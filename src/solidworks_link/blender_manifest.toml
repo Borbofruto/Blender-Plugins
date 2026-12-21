@@ -1,0 +1,12 @@
+schema_version = "1.0.0"
+id = "solidworks_link"
+version = "0.1.0"
+name = "SolidWorks Link"
+tagline = "Import or link SolidWorks parts and assemblies"
+maintainer = "Borbofruto"
+type = "add-on"
+blender_version_min = "4.5.0"
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["Import-Export"]
+[permissions]
+files = "Read CAD source documents and write external mesh caches"
